@@ -1,5 +1,5 @@
 package ACUARIO
-
+// GARCIA CCENCHO CRISTIAN RUFINO -TECSUP
 fun main() {
     /* construirAcuario() */   // ✅ llamada a la función que crea varios acuarios
     /*val acuario7 = Acuario(numeroDePeces = 29)
